@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #FFE4E1;
+  color: #333;
+}
+
+/* ENCABEZADO */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #800080;
+  color: white;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  height: 60px;
+  margin-right: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 50;
+}
+
+nav a:hover {
+  color: #000000;
+}
+
+/* HERO */
+.hero {
+  background: url('img/fondo.jpg') center/cover no-repeat;
+  color: black;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero-texto h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero-texto p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #6ab04c;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #4a154b;
+}
+
+/* BENEFICIOS */
+.contenedor {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.beneficios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.beneficio img {
+  width: 30%;
+  border-radius: 15px;
+}
+
+.beneficio h3 {
+  color: #4a154b;
+  margin: 10px 0;
+}
+
+/* GALERÍA */
+.galeria {
+  background-color: #f3f3f3;
+  padding: 10px 50px;
+  text-align: center;
+}
+
+.imagenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 50px;
+}
+
+.imagenes img {
+  width: 50%;
+  border-radius: 30px;
+}
+
+/* CONTACTO */
+.contacto {
+  padding: 120px 100px;
+  text-align: center;
+}6
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #4a154b;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6ab04c;
+}
+
+/* PIE DE PÁGINA */
+footer {
+  background-color: #4a154b;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
